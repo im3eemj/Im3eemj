@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حساب‌یار</string>
+
+    <string name="tab_dashboard">داشبورد</string>
+    <string name="tab_accounts">حساب‌ها</string>
+    <string name="tab_transactions">تراکنش‌ها</string>
+    <string name="tab_installments">اقساط</string>
+    <string name="tab_more">بیشتر</string>
+
+    <string name="welcome_title">به حساب‌یار خوش آمدی</string>
+    <string name="welcome_subtitle">دخل و خرجت را هوشمند مدیریت کن</string>
+    <string name="total_balance">موجودی کل</string>
+    <string name="color_income">درآمد</string>
+    <string name="color_expense">هزینه</string>
+    <string name="color_installment">قسط</string>
+    <string name="color_saving">پس‌انداز</string>
+    <string name="placeholder_soon">این بخش در مراحل بعد ساخته می‌شود</string>
+</resources>
